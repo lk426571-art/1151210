@@ -1,1 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>winnie｜自我介紹</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+      color: #f5f1ec;
+      background: #121522;
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 78% 8%, #352c50, transparent 55%),
+                  #121522;
+    }
+
+    main {
+      width: min(100% - 2.5rem, 65rem);
+      margin: auto;
+      padding: clamp(2.5rem, 7vw, 6rem) 0 3rem;
+    }
+
+    header {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid #ffffff38;
+    }
+
+    h1 {
+      margin: 0 0 .75rem;
+      font: 400 clamp(4rem, 13vw, 9rem)/.95 Georgia, serif;
+      letter-spacing: -.055em;
+    }
+
+    p {
+      margin: .55rem 0 0;
+      color: #ded9e6;
+      line-height: 1.8;
+    }
+
+    .job { color: #e6c89f; }
+    .intro { max-width: 36em; }
+
+    h2 {
+      margin: 2rem 0 1rem;
+      font-size: 1.15rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    article {
+      padding: 1.4rem;
+      background: #25263b;
+      border: 1px solid #ffffff29;
+      border-radius: .85rem;
+    }
+
+    h3 { margin: 0; font-size: 1.2rem; }
+
+    .symbol {
+      display: block;
+      margin-bottom: .75rem;
+      font-size: 2rem;
+      color: #e6c89f;
+    }
+
+    footer { margin-top: 1.6rem; }
+
+    @media (max-width: 46rem) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>winnie</h1>
+      <p class="job">台中銀行大雅分行・企業金融</p>
+      <p class="intro">大家好，我是維尼。我在銀行業十多年，現在負責企業授信、融資規劃和客戶經營。我喜歡用星座當作認識彼此的開場。</p>
+    </header>
+
+    <section aria-labelledby="traits">
+      <h2 id="traits">我的星座與性格</h2>
+      <div class="grid">
+        <article>
+          <span class="symbol" aria-hidden="true">♒</span>
+          <h3>太陽水瓶｜喜歡追問</h3>
+          <p>看到財報數字有落差，我會想弄清楚背後的原因。生活中也一樣，我曾把台中各區的天氣做成穿搭建議網頁。</p>
+        </article>
+
+        <article>
+          <span class="symbol" aria-hidden="true">♓</span>
+          <h3>上升雙魚｜留意別人的感受</h3>
+          <p>安排家人旅行時，我會先想長輩走起來累不累，再決定一天排幾個景點。</p>
+        </article>
+
+        <article>
+          <span class="symbol" aria-hidden="true">♌</span>
+          <h3>月亮獅子｜在意成果</h3>
+          <p>我喜歡把點子做出來，再慢慢調整。看到自己做的東西真的有人用得上，我會很有成就感。</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>課後如果想聊旅行，或交換台中私藏小吃，歡迎來找我！</p>
+    </footer>
+  </main>
+</body>
+</html>
